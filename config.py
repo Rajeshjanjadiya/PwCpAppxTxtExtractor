@@ -1,4 +1,4 @@
-api_id = "24473318"
-api_hash = "e7dd0576c5ac0ff8f90971d6bb04c8f5"
-bot_token = "8034069514:AAHUBpzSCq41jPwsJkDbXuEoVC_yCxzyuw0"
-auth_users = [5840594311]
+api_id = "31576348"
+api_hash = "b036c1a134fcbf3f5b3cc2f9af2415ac"
+bot_token = "9119481886:AAHkGeXOQ7g8y_XPeK5Q1TMV9T5IgfezmaM"
+auth_users = [5999785669]
